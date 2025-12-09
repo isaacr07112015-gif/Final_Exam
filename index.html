@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BrightPath Tutoring - Contact Us</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>BrightPath Tutoring</h1>
+
+    <!-- I chose <ul> because the order of the navigation items does not matter in which they are listed. -->
+    <nav>
+        <ul>
+            <li class="highlight">Home</li>
+            <li>Subjects</li>
+            <li class="highlight">Contact</li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <p class="highlight">BrightPath Tutoring provides personalized learning support to help students grow not only academically, but mentally. We understand that it can be tough. That is whate we are here for.</p>
+
+        <p>
+            Visit <a href="https://www.google.com" target="_blank">Google</a> to help explore more information regarding our tutoring.
+        </p>
+    </section>
+
+    <section id="contact-box">
+        <h2>Contact Us</h2>
+
+        <form>
+            <label for="name">Name:</label>
+            <input id="name" type="text" placeholder="Enter your name">
+
+            <label for="message">Message:</label>
+            <textarea id="message" placeholder="Enter your message"></textarea>
+
+            <button id="greet-btn" type="button">Get Greeting</button>
+        </form>
+
+        <p id="greeting-message"></p>
+
+        <!-- display: none removes the element fully -->
+        <p class="hide-completely">This text is hidden using display: none.</p>
+
+        <!-- visibility: hidden hides it but space remains -->
+        <p class="hide-but-keep-space">This text is hidden but still takes up space.</p>
+    </section>
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>

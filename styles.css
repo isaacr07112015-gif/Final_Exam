@@ -1,0 +1,39 @@
+/* Style all paragraphs for consistency */
+h1 {
+    color:rgb(26, 96, 189)
+}
+p {
+    font-family: Pacifico;
+    color: #333;
+    line-height: 3.2;
+}
+
+/* Class selector used on multiple elements */
+.highlight {
+    background-color: #7f9bd6;
+    font-weight: bold;
+}
+
+/* Box model demonstration on contact box */
+#contact-box {
+    padding: 25px;
+    border: 5px solid #4455aa;
+    margin: 30px;
+
+    /* Box model (inside → outside):
+       content → padding → border → margin */
+}
+
+/* Hiding elements differently */
+.hide-completely {
+    display: none;
+}
+
+.hide-but-keep-space {
+    visibility: hidden;
+}
+
+/*
+display: none removes the element from layout completely.
+visibility: hidden hides the element but keeps its space.
+*/
